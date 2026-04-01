@@ -1,0 +1,97 @@
+/* Importing Google fonts */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* Importing component files */
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/avatar.css");
+@import url("components/container.css");
+
+
+/* Ajoute ici avatar.css quand tu le créeras */
+
+/* General style rules */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+h2 {
+  text-align: center;
+}
+
+/* CONTAINER */
+.container {
+  width: 900px;
+  margin: 40px auto;
+}
+
+/* DESTINATIONS = CARTES */
+.destination {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  margin: 40px auto;
+  width: 800px;
+
+  background: white;
+  padding: 25px;
+
+  /* GROS CONTOUR NOIR */
+  border: 5px solid black;
+
+  /* EFFET 3D */
+  box-shadow: 10px 10px 0px black;
+}
+
+/* IMAGE */
+.destination img {
+  width: 200px;
+  height: 130px;
+  object-fit: cover;
+}
+
+/* HOVER 3D */
+.destination:hover {
+  transform: translate(-5px, -5px);
+  box-shadow: 15px 15px 0px black;
+  transition: 0.2s;
+}
+body {
+    background-color: #000000; /* Le fond devient noir pur */
+    color: #ffffff;           /* Le texte devient blanc pur */
+}
+/* Remplace le sélecteur actuel par celui qui cible tes cadres */
+.destination { 
+    border: 3px solid white; /* La bordure noire devient blanche */
+    /* Si tu utilisais un box-shadow pour l'effet 3D "dur" : */
+    box-shadow: 5px 5px 0 0 white; /* L'ombre dure noire devient une ombre dure blanche */
+    background-color: #000000; /* Le fond de la carte reste noir, ou utilise #111111 pour un léger contraste */
+}
+.destination { 
+    background-color: #1a1a1a; /* Un fond de cadre légèrement plus clair que le noir pur */
+    border: 2px solid #4a4a4a; /* Bordure grise discrète */
+    border-radius: 20px;       /* Arrondit joliment le cadre */
+    
+    /* L'effet 3D : une ombre "dure" grise (offset de 6px) */
+    box-shadow: 6px 6px 0px 0px #333333; 
+    
+    padding: 24px;
+    margin-bottom: 30px;
+}
+.destination h2 {
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif; /* Polices système propres */
+    font-weight: 700;         /* Titre bien épais */
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;  /* Resserre les lettres pour le style */
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+.destination p {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #a0a0a0;           /* Gris clair pour le texte */
+    font-size: 0.95rem;
+    line-height: 1.5;         /* Plus d'espace entre les lignes */
+}

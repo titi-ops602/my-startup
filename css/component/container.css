@@ -1,0 +1,32 @@
+.container {
+  width: 700px;
+  margin: 0 auto;
+  text-align: center; /* Centre tout le texte à l'intérieur du container */
+}
+
+/* 3. TES MEDIA QUERIES */
+@media (max-width: 960px) {
+  .container { width: 700px; }
+}
+@media (max-width: 720px) {
+  .container { width: 500px; }
+}
+@media (max-width: 540px) {
+  .container { width: 300px; }
+}
+
+/* 4. STYLE GENERAL */
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0px;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
